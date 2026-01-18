@@ -1,0 +1,15 @@
+# Compiled binaries
+random
+random_api
+
+# Git
+.git
+.gitignore
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Documentation (not needed in container)
+README.md
